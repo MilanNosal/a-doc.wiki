@@ -13,11 +13,11 @@ ADoc NetBeans project or its jar file (from the [https://github.com/MilanNosal/a
 
 1. Add the ADoc project (or .jar file) to the classpath of the testing project.
 
-In NetBeans IDE right-click 'Libraries' in the testing project, choose 'Add Project' or 'Add JAR/Folder' and select the ADoc project or the ADoc.jar, respectively. This will register the ADoc processor to your project.
+   In NetBeans IDE right-click 'Libraries' in the testing project, choose 'Add Project' or 'Add JAR/Folder' and select the ADoc project or the ADoc.jar, respectively. This will register the ADoc processor to your project.
 
 2. Use the `@tuke.kpi.adoc.Documented` annotation to annotated annotation types that should be documented using the ADoc tool. These annotations we will address from now as phrase annotations.
 
-E.g.:
+   E.g.:
 
     @tuke.kpi.adoc.Documented
     public @interface Deprecated {
