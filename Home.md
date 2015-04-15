@@ -19,11 +19,11 @@ ADoc NetBeans project or its jar file (from the [https://github.com/MilanNosal/a
 
    E.g.:
 
-    @tuke.kpi.adoc.Documented
-    public @interface Deprecated {
-       String version();
-       String replacement();
-    }
+       @tuke.kpi.adoc.Documented
+       public @interface Deprecated {
+          String version();
+          String replacement();
+       }
 
 3. Choose a directory where the templates for the phrase annotations will be. For each phrase annotation type create a haskell template with the same name in lowercase. Haskell function returns String value and takes as parameters String name of the annotated element (e.g. a class annotated with the `@Deprecated` annotation), and the parameters of the phrase annotation in the order they are written in the annotation type.
 
